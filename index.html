@@ -575,9 +575,9 @@
   <main id="top" class="container">
     <section class="hero">
       <div>
-        <p class="kicker">Parceria white-label para agências · 20 h/semana · MEI ativo</p>
-        <h1>Tráfego pago, vídeo com IA e rastreio de WhatsApp para agências locais</h1>
-        <p class="hero-copy">
+        <p class="kicker" id="hero-kicker">Parceria white-label para agências · 20 h/semana · MEI ativo</p>
+        <h1 id="hero-title">Tráfego pago, vídeo com IA e rastreio de WhatsApp para agências locais</h1>
+        <p class="hero-copy" id="hero-copy">
           Opero sozinho 10 contas de Meta Ads e Google Search para negócios locais em Blumenau. Produzo anúncios em vídeo com IA e gêmeos digitais para clientes que não têm tempo de gravar, e envio eventos de conversa e fechamento do WhatsApp de volta para a Meta.
         </p>
         <div class="hero-actions">
@@ -624,8 +624,8 @@
         <span class="mono-meta">06 peças · 9:16</span>
       </div>
 
-      <div class="samples-grid">
-        <article class="sample">
+      <div class="samples-grid" id="samples-grid">
+        <article class="sample" data-key="debate">
           <video controls playsinline preload="metadata" poster="media/debate_ia.jpg" width="540" height="960">
             <source src="media/debate_ia.mp4" type="video/mp4">
           </video>
@@ -813,10 +813,107 @@
         </div>
       </div>
       <div class="contact-actions">
-        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20parceria." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>Chamar no WhatsApp</a>
+        <a class="btn btn-primary" id="footer-wa" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20parceria." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>Chamar no WhatsApp</a>
         <a class="btn btn-secondary" href="media/Guilherme_dos_Santos_CV_PT.pdf" target="_blank" rel="noopener">Baixar currículo (PT)</a>
       </div>
     </section>
   </main>
+  <script>
+    (function () {
+      const slug = new URLSearchParams(location.search).get("para");
+      if (!slug) return;
+      const PROFILES = {
+        higrow: {
+          kicker: "Preparado para Tainã Krug · Higrow · Blumenau, SC",
+          title: "Do clique no WhatsApp à venda de volta na Meta, mais criativos em IA para a Higrow",
+          copy: "Separei abaixo o case de automação no WhatsApp, o clone digital para clínica que não grava e a animação 3D em código. Me manda o briefing de um cliente de saúde de vocês que eu monto um anúncio teste em IA.",
+          order: [1, 2, 5, 0, 3, 4]
+        },
+        vino: {
+          kicker: "Preparado para Fernanda Trein · VINO Marketing Digital",
+          title: "Tráfego de clínica no WhatsApp e clone digital para o protocolo da VINO",
+          copy: "Separei o clone digital de médica, a animação 3D de quiropraxia e o case de WhatsApp com eventos voltando para a Meta. Se tiver uma clínica travada sem gravar, me manda o briefing para um anúncio teste em IA.",
+          order: [2, 1, 5, 0, 3, 4]
+        },
+        blender: {
+          kicker: "Preparado para Blender Digital · Time de Saúde",
+          title: "Criativos em IA e clone de médico para escalar a carteira de saúde da Blender",
+          copy: "Para carteiras grandes em saúde, o maior gargalo é esperar o médico gravar. Separei o gêmeo digital com voz clonada, o curta 3D e o case de atendimento no WhatsApp. Me manda um briefing que eu monto um anúncio teste.",
+          order: [2, 5, 1, 0, 3, 4]
+        },
+        beaver: {
+          kicker: "Preparado para Daniel e Júlia Trainoti · Agência Beaver",
+          title: "Conectando o Agente IA e o CRM da Beaver direto na otimização da Meta",
+          copy: "Vocês já vendem Agente IA e CRM no WhatsApp. Meu foco é devolver a qualificação e a venda de volta para a Meta via CAPI, além de produzir anúncios em IA. Me manda o briefing de uma conta para um criativo teste.",
+          order: [1, 2, 0, 5, 3, 4]
+        },
+        dduarts: {
+          kicker: "Preparado para Diego Duarte · Dduarts · Blumenau, SC",
+          title: "Formatos avançados de vídeo em IA e clone digital para a carteira da Dduarts",
+          copy: "Além de reels com IA, produzo debate em estúdio 1v25, clone digital com voz clonada e curta 3D em código, com eventos de WhatsApp voltando para a Meta. Me manda o briefing de uma conta para um anúncio teste.",
+          order: [0, 2, 5, 1, 3, 4]
+        },
+        m2: {
+          kicker: "Preparado para Djôni Müller · M2 Estratégias Digitais",
+          title: "Números reais em Meta Ads, eventos CAPI no WhatsApp e vídeo em IA",
+          copy: "Sem promessa milagrosa: 377 conversas a R$ 8,70 em clínica com o mesmo vídeo após ajuste de abertura, mais automação WhatsApp e produção de criativos em IA e código. Me manda um briefing para um teste prático.",
+          order: [1, 0, 5, 2, 4, 3]
+        },
+        massaneiro: {
+          kicker: "Preparado para Luis Fernando · Massaneiro Digital",
+          title: "Variações de criativos em vídeo com IA para negócios locais sem nova diária",
+          copy: "Separei campanhas de negócios locais em Blumenau (fábrica B2B, delivery e serviços) onde multiplico criativos em IA sem travar na gravação. Me manda uma conta que está no mesmo anúncio há meses para um vídeo teste.",
+          order: [4, 3, 0, 1, 5, 2]
+        },
+        blumen: {
+          kicker: "Preparado para Blumen Marketing · Blumenau, SC",
+          title: "Produção de vídeo em IA e motion em código para aliviar a operação da Blumen",
+          copy: "Animação 3D em código, motion editorial e criativos em IA entregues por demanda para destravar a fila de design e tráfego. Me mandem um briefing de cliente que eu entrego um anúncio teste pronto.",
+          order: [5, 1, 3, 0, 4, 2]
+        },
+        eibenhaus: {
+          kicker: "Preparado para Eibenhaus · Imobiliário BR e EUA",
+          title: "Tour 3D em IA a partir de fotos, clone de corretor e CAPI de visitas agendadas",
+          copy: "Em imobiliário o lead decide no WhatsApp. Devolvo visitas agendadas para a Meta buscar compradores e transformo fotos estáticas do imóvel em vídeo 3D. Me manda um lançamento que eu monto um anúncio teste.",
+          order: [1, 0, 2, 5, 4, 3],
+          injectTour: true
+        },
+        markplus: {
+          kicker: "Preparado para Rafael · Markplus Agência",
+          title: "Anúncios em vídeo com IA por carro do estoque sem gravação toda semana",
+          copy: "Para concessionárias, o estoque muda toda semana. Produzo porta-voz fixo da loja ou clone do vendedor em IA e envio visitas do WhatsApp de volta para a Meta. Me manda um carro do estoque para um teste.",
+          order: [0, 1, 4, 2, 3, 5]
+        }
+      };
+      const cfg = PROFILES[slug.toLowerCase()];
+      if (!cfg) return;
+      document.getElementById("hero-kicker").textContent = cfg.kicker;
+      document.getElementById("hero-title").textContent = cfg.title;
+      document.getElementById("hero-copy").textContent = cfg.copy;
+      const grid = document.getElementById("samples-grid");
+      if (grid && cfg.order) {
+        const cards = Array.from(grid.children);
+        if (cfg.injectTour && cards[3]) {
+          cards[3].innerHTML = `
+            <video controls playsinline preload="metadata" poster="media/tour_imovel_ia.jpg" width="540" height="960">
+              <source src="media/tour_imovel_ia.mp4" type="video/mp4">
+            </video>
+            <div class="sample-body">
+              <div class="sample-meta"><span class="sample-idx">01</span><span>Imobiliário · IA a partir de fotos</span></div>
+              <h3>Tour 3D gerado só com fotos do imóvel</h3>
+              <p>Movimento contínuo de câmera pelos cômodos gerado por IA usando apenas fotos estáticas do apartamento, sem equipe de filmagem.</p>
+            </div>`;
+          cfg.order = [3, 1, 0, 2, 5, 4];
+        }
+        cfg.order.forEach((origIdx, pos) => {
+          const card = cards[origIdx];
+          if (!card) return;
+          const idxEl = card.querySelector(".sample-idx");
+          if (idxEl) idxEl.textContent = String(pos + 1).padStart(2, "0");
+          grid.appendChild(card);
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
