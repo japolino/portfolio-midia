@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guilherme dos Santos — Tráfego Pago, Criativos IA & Automação para Agências</title>
+  <meta name="description" content="Portfólio de Tráfego Pago (Meta & Google Ads), Criativos em IA, Gêmeos Digitais e Automação WhatsApp + CAPI em Blumenau, SC.">
+  <style>
+    :root {
+      --bg: #090b10;
+      --surface: #111622;
+      --surface-2: #171e2e;
+      --border: rgba(255,255,255,0.09);
+      --text: #f3f6fb;
+      --muted: #9aa7bd;
+      --accent: #22c55e;
+      --accent-soft: rgba(34,197,94,0.14);
+      --blue: #38bdf8;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
+      background: radial-gradient(circle at top right, rgba(34,197,94,0.08), transparent 40%), var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 80px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding-bottom: 24px; border-bottom: 1px solid var(--border); flex-wrap: wrap;
+    }
+    .brand { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+    .brand span { color: var(--muted); font-weight: 400; font-size: 14px; margin-left: 8px; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
+      text-decoration: none; transition: transform .15s ease, opacity .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: .94; }
+    .btn-primary { background: var(--accent); color: #052e16; }
+    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
+
+    .hero {
+      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: center;
+      padding: 44px 0 36px;
+    }
+    .pill {
+      display: inline-block; background: var(--accent-soft); color: #4ade80;
+      border: 1px solid rgba(34,197,94,0.28); border-radius: 999px;
+      padding: 5px 12px; font-size: 12px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 { font-size: clamp(28px, 4.2vw, 44px); line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 16px; }
+    .sub { color: var(--muted); font-size: 16px; max-width: 56ch; margin-bottom: 24px; }
+    .stats {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px;
+    }
+    .stat {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
+    }
+    .stat b { display: block; font-size: 22px; color: var(--text); letter-spacing: -0.02em; }
+    .stat span { font-size: 13px; color: var(--muted); }
+
+    .reel-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.45);
+    }
+    .reel-card video {
+      width: 100%; max-height: 540px; border-radius: 12px; background: #000; display: block;
+    }
+    .reel-cap {
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 12px; color: var(--muted); padding: 10px 4px 2px;
+    }
+
+    section { margin-top: 56px; }
+    h2 { font-size: 24px; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .sec-sub { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .card video {
+      width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #000; display: block;
+    }
+    .card-body { padding: 14px 16px 16px; flex: 1; }
+    .tag {
+      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em;
+      text-transform: uppercase; color: var(--blue); margin-bottom: 6px;
+    }
+    .card-body h3 { font-size: 16px; margin-bottom: 6px; }
+    .card-body p { font-size: 13px; color: var(--muted); }
+
+    .results-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    .res-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+    }
+    .res-metric { font-size: 26px; font-weight: 800; color: var(--accent); letter-spacing: -0.02em; }
+    .res-client { font-weight: 700; font-size: 15px; margin: 4px 0; }
+    .res-note { font-size: 13px; color: var(--muted); }
+
+    .services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+    .srv {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    }
+    .srv h3 { font-size: 16px; margin-bottom: 8px; }
+    .srv p { font-size: 14px; color: var(--muted); }
+
+    .cta-box {
+      margin-top: 56px; background: linear-gradient(135deg, rgba(34,197,94,0.14), rgba(56,189,248,0.08));
+      border: 1px solid rgba(34,197,94,0.28); border-radius: 20px; padding: 32px 28px;
+      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    }
+    .cta-box h2 { margin-bottom: 6px; }
+    .cta-box p { color: var(--muted); font-size: 15px; max-width: 52ch; }
+
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding-top: 28px; }
+      .grid-3, .results-grid, .services { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">Guilherme dos Santos <span>Blumenau, SC</span></div>
+      <div class="actions">
+        <a class="btn btn-ghost" href="media/Guilherme_dos_Santos_CV_PT.pdf" target="_blank">Currículo (PDF)</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/guilherme-dos-santos-60a264298/" target="_blank">LinkedIn</a>
+        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20de%20tr%C3%A1fego%20e%20criativos%20IA." target="_blank">Chamar no WhatsApp</a>
+      </div>
+    </header>
+
+    <div class="hero">
+      <div>
+        <div class="pill">Disponível para agências · Freela ou Parceria</div>
+        <h1>Tráfego Pago, Criativos em IA e Automação WhatsApp prontos para escalar clientes.</h1>
+        <p class="sub">
+          Atuo em Blumenau como único gestor de tráfego e operações de agência (10 contas ativas).
+          Entrego campanhas de Meta e Google Search, produção rápida de anúncios com IA/gêmeos digitais — sem travar na gravação do cliente — e rastreamento de conversões do WhatsApp de volta para a Meta.
+        </p>
+        <div class="stats">
+          <div class="stat"><b>10 contas</b><span>Meta Ads + Google Search ativas</span></div>
+          <div class="stat"><b>2.000+ leads</b><span>R$ 1M+ em receita para clientes locais</span></div>
+          <div class="stat"><b>R$ 6,33–9,14</b><span>Custo/conversa nos campeões locais</span></div>
+          <div class="stat"><b>~30h/semana</b><span>Economizadas com automação WhatsApp + IA</span></div>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank">Conversar no WhatsApp</a>
+          <a class="btn btn-ghost" href="#criativos">Ver criativos completos ↓</a>
+        </div>
+      </div>
+
+      <div class="reel-card">
+        <video controls playsinline preload="metadata" poster="media/showreel.jpg">
+          <source src="media/showreel.mp4" type="video/mp4">
+        </video>
+        <div class="reel-cap">
+          <span>Showreel · 38s (7 formatos reais)</span>
+          <span>Meta Ads + IA</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="criativos">
+      <h2>Amostras de Criativos em IA & Gêmeos Digitais</h2>
+      <p class="sec-sub">Anúncios produzidos para clientes reais em Blumenau e região — do clone digital com voz clonada ao UGC de alimentação e motion explicativo.</p>
+      <div class="grid-3">
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="media/debate_ia.jpg">
+            <source src="media/debate_ia.mp4" type="video/mp4">
+          </video>
+          <div class="card-body">
+            <div class="tag">Clone Digital · 1v25</div>
+            <h3>Debate em Estúdio (100% IA)</h3>
+            <p>Formato de alta retenção estilo debate com réplica digital do cliente, áudio natural em PT-BR e legenda dinâmica.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="media/entrevista_ia.jpg">
+            <source src="media/entrevista_ia.mp4" type="video/mp4">
+          </video>
+          <div class="card-body">
+            <div class="tag">Entrevista IA</div>
+            <h3>Podcast / Entrevista Sem Estúdio</h3>
+            <p>Anúncio de 15s em formato entrevista gerado por IA para testar ganchos rápidos sem mobilizar equipe de filmagem.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="media/clone_digital.jpg">
+            <source src="media/clone_digital.mp4" type="video/mp4">
+          </video>
+          <div class="card-body">
+            <div class="tag">Gêmeo Digital · Saúde</div>
+            <h3>Clone da Médica + Voz Clonada</h3>
+            <p>Experimento de réplica digital para clínica em Blumenau: permite testar múltiplos roteiros sem tomar tempo da agenda médica.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="media/ugc_influencer_ia.jpg">
+            <source src="media/ugc_influencer_ia.mp4" type="video/mp4">
+          </video>
+          <div class="card-body">
+            <div class="tag">UGC Influencer IA · Food</div>
+            <h3>Anúncio Delivery / Hamburgueria</h3>
+            <p>Criativo estilo criador de conteúdo com takes realistas do combo e entrega — zero diária de produtora.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="media/comercial_vagua.jpg">
+            <source src="media/comercial_vagua.mp4" type="video/mp4">
+          </video>
+          <div class="card-body">
+            <div class="tag">Comercial IA + Fábrica Real</div>
+            <h3>VAGUÁ Meias · Blumenau</h3>
+            <p>Combinação de cenas IA com filmagem da fábrica local. Campanha de meias personalizadas rodando a R$ 6,57/conversa.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <video controls playsinline preload="metadata" poster="media/motion_performance.jpg">
+            <source src="media/motion_performance.mp4" type="video/mp4">
+          </video>
+          <div class="card-body">
+            <div class="tag">Motion Ad · Performance</div>
+            <h3>Explicativo Animado (Funil Real)</h3>
+            <p>Peça animada via código (Remotion/Three.js) explicando economia de funil e custo por agendamento para clínicas.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Resultados Comprovados em Contas Locais (Meta Ads · CTWA)</h2>
+      <p class="sec-sub">Dados reais do Gerenciador de Anúncios em contas gerenciadas em Blumenau (conversas iniciadas no WhatsApp).</p>
+      <div class="results-grid">
+        <div class="res-card">
+          <div class="res-metric">R$ 8,70 / conv</div>
+          <div class="res-client">Clécia Quiropraxia · 377 conversas</div>
+          <div class="res-note">Teste de gancho provou 377 vs 7 conversas com o mesmo vídeo — ajuste de abertura + oferta direta.</div>
+        </div>
+        <div class="res-card">
+          <div class="res-metric">R$ 8,44 / conv</div>
+          <div class="res-client">Limpa Telhas Blumenau · 273 conversas</div>
+          <div class="res-note">Criativo antes/depois com âncora de custo de troca do telhado + oferta empilhada e escassez real.</div>
+        </div>
+        <div class="res-card">
+          <div class="res-metric">R$ 6,33 / conv</div>
+          <div class="res-client">Residencial Mãos que Cuidam · 243+ conv</div>
+          <div class="res-note">Selo de filtro anti-curioso ("Não é vaga de emprego") cortou leads desqualificados e reduziu o CPA.</div>
+        </div>
+        <div class="res-card">
+          <div class="res-metric">R$ 8,17–9,14</div>
+          <div class="res-client">Geni Podóloga · 425+ conversas</div>
+          <div class="res-note">Troca de ângulo para quebra de mito cortou o custo por conversa em ~30%, mantendo fluxo diário.</div>
+        </div>
+        <div class="res-card">
+          <div class="res-metric">R$ 6,57 / conv</div>
+          <div class="res-client">VAGUÁ B2B (Blumenau) · 132+ conversas</div>
+          <div class="res-note">Campanha B2B de brindes/meias personalizadas com fábrica local e envio rápido de logo no WhatsApp.</div>
+        </div>
+        <div class="res-card">
+          <div class="res-metric">CAPI + WhatsApp</div>
+          <div class="res-client">Rastreamento de ponta a ponta</div>
+          <div class="res-note">Automação que lê atendimentos no WhatsApp e devolve eventos reais de conversão para otimizar o algoritmo da Meta.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Como posso somar na sua agência</h2>
+      <p class="sec-sub">Modelo flexível (freela recorrente por conta, pacote de criativos IA ou parceria part-time — MEI ativo com emissão de NF).</p>
+      <div class="services">
+        <div class="srv">
+          <h3>1. Gestão de Tráfego Pago</h3>
+          <p>Meta Ads (CTWA, formulários, vendas) e Google Search para clínicas e negócios locais — com foco em lead qualificado, não só clique barato.</p>
+        </div>
+        <div class="srv">
+          <h3>2. Criativos em IA & Gêmeos Digitais</h3>
+          <p>Produção ágil de variações em vídeo, apresentadores IA e clones digitais para clientes que nunca têm tempo de gravar.</p>
+        </div>
+        <div class="srv">
+          <h3>3. Automação & Tracking (n8n + CAPI)</h3>
+          <p>Atendimento inicial automatizado no WhatsApp, qualificação de leads e devolução de eventos de conversão para a Meta Ads.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="cta-box">
+      <div>
+        <h2>Quer testar em uma conta ou conversar 10 min?</h2>
+        <p>Estou em Blumenau, emito NF como MEI e tenho disponibilidade imediata para parceria recorrente ou demanda pontual de tráfego e criativos IA.</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20parceria." target="_blank">Chamar no WhatsApp</a>
+        <a class="btn btn-ghost" href="media/Guilherme_dos_Santos_CV_PT.pdf" target="_blank">Baixar CV (PT)</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
