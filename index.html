@@ -191,8 +191,8 @@
     /* Compact tabular ledger under hero actions */
     .ledger {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
+      grid-template-columns: repeat(4, minmax(0, max-content));
+      gap: 24px 28px;
       padding-top: 24px;
       border-top: 1px solid var(--line);
     }
@@ -201,15 +201,17 @@
       font-size: 13px;
       color: var(--ink-muted);
       margin-bottom: 4px;
+      white-space: nowrap;
     }
 
     .ledger-item dd {
       margin: 0;
       font-family: var(--font-mono);
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 500;
       font-variant-numeric: tabular-nums;
       color: var(--ink);
+      white-space: nowrap;
     }
 
     /* Bright moment 1: screening monitor frame for showreel */
@@ -218,7 +220,7 @@
       border-radius: 16px;
       padding: 8px;
       box-shadow: 0 20px 44px rgba(23, 22, 20, 0.14);
-      max-width: 360px;
+      max-width: 312px;
       margin-inline: auto;
       width: 100%;
     }
@@ -226,6 +228,7 @@
     .monitor video {
       display: block;
       width: 100%;
+      height: auto;
       aspect-ratio: 9 / 16;
       border-radius: 8px;
       background-color: #0b0b0a;
@@ -303,6 +306,7 @@
     .sample video {
       display: block;
       width: 100%;
+      height: auto;
       aspect-ratio: 9 / 16;
       border-radius: 6px;
       background-color: #161513;
