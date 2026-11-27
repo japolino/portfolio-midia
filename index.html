@@ -3,308 +3,787 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Guilherme dos Santos — Tráfego Pago, Criativos IA & Automação para Agências</title>
-  <meta name="description" content="Portfólio de Tráfego Pago (Meta & Google Ads), Criativos em IA, Gêmeos Digitais e Automação WhatsApp + CAPI em Blumenau, SC.">
+  <meta name="color-scheme" content="light">
+  <title>Guilherme dos Santos, tráfego pago e criativos em IA em Blumenau</title>
+  <meta name="description" content="Portfólio de Guilherme dos Santos em Blumenau: gestão de Meta e Google Ads, criativos em vídeo com IA, gêmeos digitais e rastreamento de conversões do WhatsApp para a Meta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #090b10;
-      --surface: #111622;
-      --surface-2: #171e2e;
-      --border: rgba(255,255,255,0.09);
-      --text: #f3f6fb;
-      --muted: #9aa7bd;
-      --accent: #22c55e;
-      --accent-soft: rgba(34,197,94,0.14);
-      --blue: #38bdf8;
-      --radius: 16px;
+      --bg: #f7f5f0;
+      --surface: #ffffff;
+      --surface-muted: #efeae0;
+      --ink: #171614;
+      --ink-secondary: #4e4b45;
+      --ink-muted: #78736a;
+      --line: rgba(23, 22, 20, 0.1);
+      --line-strong: rgba(23, 22, 20, 0.18);
+      --accent: #146c43;
+      --accent-hover: #0f5434;
+      --accent-ink: #ffffff;
+      --accent-soft: rgba(20, 108, 67, 0.1);
+      --font-sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+      --ease: cubic-bezier(0.2, 0, 0, 1);
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-color: rgba(23, 22, 20, 0.24) transparent;
+    }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Roboto, sans-serif;
-      background: radial-gradient(circle at top right, rgba(34,197,94,0.08), transparent 40%), var(--bg);
-      color: var(--text);
+      margin: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      font-weight: 400;
       line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 28px 20px 80px; }
-    .topbar {
-      display: flex; align-items: center; justify-content: space-between; gap: 12px;
-      padding-bottom: 24px; border-bottom: 1px solid var(--border); flex-wrap: wrap;
+
+    a { color: inherit; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 6px;
     }
-    .brand { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
-    .brand span { color: var(--muted); font-weight: 400; font-size: 14px; margin-left: 8px; }
-    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+
+    .container {
+      width: min(1120px, 100%);
+      margin-inline: auto;
+      padding-inline: 24px;
+    }
+
+    /* Navigation: quiet chrome, one primary button */
+    .site-header {
+      border-bottom: 1px solid var(--line);
+      background-color: var(--bg);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 68px;
+      flex-wrap: wrap;
+      padding-block: 12px;
+    }
+
+    .wordmark {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 12px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ink);
+    }
+
+    .wordmark-loc {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-link {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      text-decoration: none;
+      transition: color 140ms var(--ease);
+    }
+
+    .nav-link:hover { color: var(--ink); }
+
+    /* Controls: nested 8px radius, two button weights max */
     .btn {
-      display: inline-flex; align-items: center; gap: 8px;
-      padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
-      text-decoration: none; transition: transform .15s ease, opacity .15s ease;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 40px;
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1px solid transparent;
+      transition: background-color 140ms var(--ease), border-color 140ms var(--ease), color 140ms var(--ease), transform 120ms var(--ease);
     }
-    .btn:hover { transform: translateY(-1px); opacity: .94; }
-    .btn-primary { background: var(--accent); color: #052e16; }
-    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
 
+    .btn:active { transform: scale(0.985); }
+
+    .btn-primary {
+      background-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover { background-color: var(--accent-hover); }
+
+    .btn-secondary {
+      background-color: var(--surface);
+      color: var(--ink);
+      border-color: var(--line-strong);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-muted);
+      border-color: rgba(23, 22, 20, 0.28);
+    }
+
+    /* Hero: asymmetric split, screening monitor on right */
     .hero {
-      display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 36px; align-items: center;
-      padding: 44px 0 36px;
-    }
-    .pill {
-      display: inline-block; background: var(--accent-soft); color: #4ade80;
-      border: 1px solid rgba(34,197,94,0.28); border-radius: 999px;
-      padding: 5px 12px; font-size: 12px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase;
-      margin-bottom: 16px;
-    }
-    h1 { font-size: clamp(28px, 4.2vw, 44px); line-height: 1.12; letter-spacing: -0.03em; margin-bottom: 16px; }
-    .sub { color: var(--muted); font-size: 16px; max-width: 56ch; margin-bottom: 24px; }
-    .stats {
-      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px;
-    }
-    .stat {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px 16px;
-    }
-    .stat b { display: block; font-size: 22px; color: var(--text); letter-spacing: -0.02em; }
-    .stat span { font-size: 13px; color: var(--muted); }
-
-    .reel-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.45);
-    }
-    .reel-card video {
-      width: 100%; max-height: 540px; border-radius: 12px; background: #000; display: block;
-    }
-    .reel-cap {
-      display: flex; justify-content: space-between; align-items: center;
-      font-size: 12px; color: var(--muted); padding: 10px 4px 2px;
+      padding-block: 48px 56px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+      gap: 48px;
+      align-items: center;
     }
 
-    section { margin-top: 56px; }
-    h2 { font-size: 24px; letter-spacing: -0.02em; margin-bottom: 8px; }
-    .sec-sub { color: var(--muted); font-size: 15px; margin-bottom: 22px; }
+    .kicker {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin: 0 0 16px;
+    }
 
-    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
-    .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      overflow: hidden; display: flex; flex-direction: column;
+    h1 {
+      font-size: clamp(32px, 4.4vw, 48px);
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.025em;
+      text-wrap: balance;
+      margin: 0 0 20px;
+      color: var(--ink);
     }
-    .card video {
-      width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #000; display: block;
-    }
-    .card-body { padding: 14px 16px 16px; flex: 1; }
-    .tag {
-      display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .04em;
-      text-transform: uppercase; color: var(--blue); margin-bottom: 6px;
-    }
-    .card-body h3 { font-size: 16px; margin-bottom: 6px; }
-    .card-body p { font-size: 13px; color: var(--muted); }
 
-    .results-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
-    .res-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 18px;
+    .hero-copy {
+      font-size: 17px;
+      color: var(--ink-secondary);
+      max-width: 52ch;
+      text-wrap: pretty;
+      margin: 0 0 28px;
     }
-    .res-metric { font-size: 26px; font-weight: 800; color: var(--accent); letter-spacing: -0.02em; }
-    .res-client { font-weight: 700; font-size: 15px; margin: 4px 0; }
-    .res-note { font-size: 13px; color: var(--muted); }
 
-    .services { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-    .srv {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
     }
-    .srv h3 { font-size: 16px; margin-bottom: 8px; }
-    .srv p { font-size: 14px; color: var(--muted); }
 
-    .cta-box {
-      margin-top: 56px; background: linear-gradient(135deg, rgba(34,197,94,0.14), rgba(56,189,248,0.08));
-      border: 1px solid rgba(34,197,94,0.28); border-radius: 20px; padding: 32px 28px;
-      display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    /* Compact tabular ledger under hero actions */
+    .ledger {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
     }
-    .cta-box h2 { margin-bottom: 6px; }
-    .cta-box p { color: var(--muted); font-size: 15px; max-width: 52ch; }
 
-    @media (max-width: 860px) {
-      .hero { grid-template-columns: 1fr; padding-top: 28px; }
-      .grid-3, .results-grid, .services { grid-template-columns: 1fr; }
+    .ledger-item dt {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .ledger-item dd {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 500;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink);
+    }
+
+    /* Bright moment 1: screening monitor frame for showreel */
+    .monitor {
+      background-color: #161513;
+      border-radius: 16px;
+      padding: 8px;
+      box-shadow: 0 20px 44px rgba(23, 22, 20, 0.14);
+      max-width: 360px;
+      margin-inline: auto;
+      width: 100%;
+    }
+
+    .monitor video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 8px;
+      background-color: #0b0b0a;
+      object-fit: cover;
+    }
+
+    .monitor-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 6px 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: #b7b2a8;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Sections */
+    .section {
+      padding-block: 56px;
+      border-top: 1px solid var(--line);
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 640px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      font-size: clamp(22px, 2.6vw, 28px);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      text-wrap: balance;
+      margin: 0 0 8px;
+    }
+
+    .section-note {
+      font-size: 15px;
+      color: var(--ink-secondary);
+      max-width: 58ch;
+      text-wrap: pretty;
+      margin: 0;
+    }
+
+    .mono-meta {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--ink-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Video samples grid */
+    .samples-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .sample {
+      background-color: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 8px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .sample video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 9 / 16;
+      border-radius: 6px;
+      background-color: #161513;
+      object-fit: cover;
+    }
+
+    .sample-body {
+      padding: 14px 8px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .sample-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .sample-idx { color: var(--accent); font-weight: 500; }
+
+    .sample h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .sample p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    /* Bright moment 2: ranked Meta Ads performance table with proportional bars */
+    .perf-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.55fr) minmax(260px, 0.85fr);
+      gap: 24px;
+      align-items: start;
+    }
+
+    .table-wrap {
+      background-color: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+
+    th {
+      text-align: left;
+      font-weight: 500;
+      font-size: 13px;
+      color: var(--ink-muted);
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: middle;
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+
+    tbody tr:hover { background-color: rgba(23, 22, 20, 0.025); }
+
+    .num {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+      white-space: nowrap;
+    }
+
+    .niche-title { font-weight: 500; color: var(--ink); display: block; }
+    .niche-note { font-size: 13px; color: var(--ink-muted); display: block; margin-top: 2px; }
+
+    .bar-track {
+      width: 96px;
+      height: 6px;
+      background-color: var(--surface-muted);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      background-color: #969086;
+      border-radius: 3px;
+    }
+
+    .bar-fill.lead { background-color: var(--accent); }
+
+    .perf-aside {
+      background-color: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 20px;
+    }
+
+    .perf-aside h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0 0 10px;
+    }
+
+    .perf-aside p {
+      font-size: 14px;
+      color: var(--ink-secondary);
+      margin: 0 0 16px;
+      text-wrap: pretty;
+    }
+
+    .aside-list {
+      list-style: none;
+      margin: 0;
+      padding: 16px 0 0;
+      border-top: 1px solid var(--line);
+      display: grid;
+      gap: 12px;
+    }
+
+    .aside-list li {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: 8px;
+      font-size: 14px;
+      color: var(--ink-secondary);
+    }
+
+    .aside-list span {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      padding-top: 2px;
+    }
+
+    /* Offer rows: clean horizontal rows instead of template 3-card grid */
+    .offer-list {
+      border-top: 1px solid var(--line);
+    }
+
+    .offer-row {
+      display: grid;
+      grid-template-columns: 44px minmax(0, 240px) minmax(0, 1fr);
+      gap: 20px;
+      padding-block: 20px;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+
+    .offer-num {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .offer-row h3 {
+      font-size: 16px;
+      font-weight: 500;
+      margin: 0;
+    }
+
+    .offer-row p {
+      font-size: 15px;
+      color: var(--ink-secondary);
+      margin: 0;
+      text-wrap: pretty;
+    }
+
+    /* Footer contact block: calm surface, no gradient */
+    .contact-band {
+      margin-top: 56px;
+      margin-bottom: 64px;
+      background-color: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 16px;
+      padding: 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .contact-band h2 { margin-bottom: 6px; }
+    .contact-band p { margin: 0; font-size: 15px; color: var(--ink-secondary); max-width: 52ch; }
+    .contact-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding-block: 32px 40px; gap: 32px; }
+      .ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .samples-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .perf-layout { grid-template-columns: 1fr; }
+      .offer-row { grid-template-columns: 36px minmax(0, 1fr); }
+      .offer-row p { grid-column: 2; }
+    }
+
+    @media (max-width: 600px) {
+      .container { padding-inline: 16px; }
+      .samples-grid { grid-template-columns: 1fr; }
+      .nav-links { gap: 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .btn { transition: none; }
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <div class="brand">Guilherme dos Santos <span>Blumenau, SC</span></div>
-      <div class="actions">
-        <a class="btn btn-ghost" href="media/Guilherme_dos_Santos_CV_PT.pdf" target="_blank">Currículo (PDF)</a>
-        <a class="btn btn-ghost" href="https://www.linkedin.com/in/guilherme-dos-santos-60a264298/" target="_blank">LinkedIn</a>
-        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20de%20tr%C3%A1fego%20e%20criativos%20IA." target="_blank">Chamar no WhatsApp</a>
-      </div>
-    </header>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="#top">
+        <span>Guilherme dos Santos</span>
+        <span class="wordmark-loc">Blumenau, SC</span>
+      </a>
+      <nav class="nav-links" aria-label="Links principais">
+        <a class="nav-link" href="#criativos">Criativos</a>
+        <a class="nav-link" href="#resultados">Resultados</a>
+        <a class="nav-link" href="media/Guilherme_dos_Santos_CV_PT.pdf" target="_blank" rel="noopener">Currículo PDF</a>
+        <a class="nav-link" href="https://www.linkedin.com/in/guilherme-dos-santos-60a264298/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20de%20tr%C3%A1fego%20e%20criativos%20IA." target="_blank" rel="noopener">Falar no WhatsApp</a>
+      </nav>
+    </div>
+  </header>
 
-    <div class="hero">
+  <main id="top" class="container">
+    <section class="hero">
       <div>
-        <div class="pill">Disponível para agências · Freela ou Parceria</div>
-        <h1>Tráfego Pago, Criativos em IA e Automação WhatsApp prontos para escalar clientes.</h1>
-        <p class="sub">
-          Atuo em Blumenau como único gestor de tráfego e operações de agência (10 contas ativas).
-          Entrego campanhas de Meta e Google Search, produção rápida de anúncios com IA/gêmeos digitais — sem travar na gravação do cliente — e rastreamento de conversões do WhatsApp de volta para a Meta.
+        <p class="kicker">Parceria white-label para agências · 20 h/semana · MEI ativo</p>
+        <h1>Tráfego pago, vídeo com IA e rastreio de WhatsApp para agências locais</h1>
+        <p class="hero-copy">
+          Opero sozinho 10 contas de Meta Ads e Google Search para negócios locais em Blumenau. Produzo anúncios em vídeo com IA e gêmeos digitais para clientes que não têm tempo de gravar, e envio eventos de conversa e fechamento do WhatsApp de volta para a Meta.
         </p>
-        <div class="stats">
-          <div class="stat"><b>10 contas</b><span>Meta Ads + Google Search ativas</span></div>
-          <div class="stat"><b>2.000+ leads</b><span>R$ 1M+ em receita para clientes locais</span></div>
-          <div class="stat"><b>R$ 6,33–9,14</b><span>Custo/conversa nos campeões locais</span></div>
-          <div class="stat"><b>~30h/semana</b><span>Economizadas com automação WhatsApp + IA</span></div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+          <a class="btn btn-secondary" href="#criativos">Assistir aos criativos</a>
         </div>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20queria%20conversar." target="_blank">Conversar no WhatsApp</a>
-          <a class="btn btn-ghost" href="#criativos">Ver criativos completos ↓</a>
-        </div>
+        <dl class="ledger">
+          <div class="ledger-item">
+            <dt>Contas ativas</dt>
+            <dd>10</dd>
+          </div>
+          <div class="ledger-item">
+            <dt>Leads gerados</dt>
+            <dd>2.000+</dd>
+          </div>
+          <div class="ledger-item">
+            <dt>Campeões CTWA</dt>
+            <dd>R$ 6,33–9,14</dd>
+          </div>
+          <div class="ledger-item">
+            <dt>Ganho operacional</dt>
+            <dd>30 h/sem</dd>
+          </div>
+        </dl>
       </div>
 
-      <div class="reel-card">
-        <video controls playsinline preload="metadata" poster="media/showreel.jpg">
+      <div class="monitor">
+        <video controls playsinline preload="metadata" poster="media/showreel.jpg" width="720" height="1280">
           <source src="media/showreel.mp4" type="video/mp4">
         </video>
-        <div class="reel-cap">
-          <span>Showreel · 38s (7 formatos reais)</span>
-          <span>Meta Ads + IA</span>
+        <div class="monitor-bar">
+          <span>Showreel · 7 formatos</span>
+          <span>00:38</span>
         </div>
       </div>
-    </div>
+    </section>
 
-    <section id="criativos">
-      <h2>Amostras de Criativos em IA & Gêmeos Digitais</h2>
-      <p class="sec-sub">Anúncios produzidos para clientes reais em Blumenau e região — do clone digital com voz clonada ao UGC de alimentação e motion explicativo.</p>
-      <div class="grid-3">
-        <article class="card">
-          <video controls playsinline preload="metadata" poster="media/debate_ia.jpg">
+    <section id="criativos" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Amostras de criativos em IA e gêmeos digitais</h2>
+          <p class="section-note">Peças completas produzidas para campanhas reais em Blumenau e região, sem diária de produtora e sem depender da agenda do cliente para gravar.</p>
+        </div>
+        <span class="mono-meta">06 peças · 9:16</span>
+      </div>
+
+      <div class="samples-grid">
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="media/debate_ia.jpg" width="540" height="960">
             <source src="media/debate_ia.mp4" type="video/mp4">
           </video>
-          <div class="card-body">
-            <div class="tag">Clone Digital · 1v25</div>
-            <h3>Debate em Estúdio (100% IA)</h3>
-            <p>Formato de alta retenção estilo debate com réplica digital do cliente, áudio natural em PT-BR e legenda dinâmica.</p>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">01</span><span>Clone digital · Debate 1v25</span></div>
+            <h3>Debate em estúdio feito em IA</h3>
+            <p>Formato de retenção alta com réplica digital do cliente, áudio natural em português e legenda dinâmica.</p>
           </div>
         </article>
 
-        <article class="card">
-          <video controls playsinline preload="metadata" poster="media/entrevista_ia.jpg">
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="media/entrevista_ia.jpg" width="540" height="960">
             <source src="media/entrevista_ia.mp4" type="video/mp4">
           </video>
-          <div class="card-body">
-            <div class="tag">Entrevista IA</div>
-            <h3>Podcast / Entrevista Sem Estúdio</h3>
-            <p>Anúncio de 15s em formato entrevista gerado por IA para testar ganchos rápidos sem mobilizar equipe de filmagem.</p>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">02</span><span>Entrevista em IA · 15 s</span></div>
+            <h3>Podcast sem estúdio</h3>
+            <p>Roteiro curto de teste de gancho gerado por IA para validar ângulos antes de escalar verba.</p>
           </div>
         </article>
 
-        <article class="card">
-          <video controls playsinline preload="metadata" poster="media/clone_digital.jpg">
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="media/clone_digital.jpg" width="540" height="960">
             <source src="media/clone_digital.mp4" type="video/mp4">
           </video>
-          <div class="card-body">
-            <div class="tag">Gêmeo Digital · Saúde</div>
-            <h3>Clone da Médica + Voz Clonada</h3>
-            <p>Experimento de réplica digital para clínica em Blumenau: permite testar múltiplos roteiros sem tomar tempo da agenda médica.</p>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">03</span><span>Gêmeo digital · Saúde</span></div>
+            <h3>Clone da médica com voz clonada</h3>
+            <p>Experimento para clínica em Blumenau que permite rodar novos roteiros sem parar o consultório.</p>
           </div>
         </article>
 
-        <article class="card">
-          <video controls playsinline preload="metadata" poster="media/ugc_influencer_ia.jpg">
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="media/ugc_influencer_ia.jpg" width="540" height="960">
             <source src="media/ugc_influencer_ia.mp4" type="video/mp4">
           </video>
-          <div class="card-body">
-            <div class="tag">UGC Influencer IA · Food</div>
-            <h3>Anúncio Delivery / Hamburgueria</h3>
-            <p>Criativo estilo criador de conteúdo com takes realistas do combo e entrega — zero diária de produtora.</p>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">04</span><span>UGC em IA · Alimentação</span></div>
+            <h3>Anúncio estilo criador para delivery</h3>
+            <p>Cenas realistas do combo e da entrega com ritmo de rede social para testes semanais de oferta.</p>
           </div>
         </article>
 
-        <article class="card">
-          <video controls playsinline preload="metadata" poster="media/comercial_vagua.jpg">
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="media/comercial_vagua.jpg" width="540" height="960">
             <source src="media/comercial_vagua.mp4" type="video/mp4">
           </video>
-          <div class="card-body">
-            <div class="tag">Comercial IA + Fábrica Real</div>
-            <h3>VAGUÁ Meias · Blumenau</h3>
-            <p>Combinação de cenas IA com filmagem da fábrica local. Campanha de meias personalizadas rodando a R$ 6,57/conversa.</p>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">05</span><span>Comercial IA + fábrica real</span></div>
+            <h3>Campanha B2B local em Blumenau</h3>
+            <p>Mistura cenas geradas por IA com gravação da linha de produção real. Conversa a R$ 6,57 na Meta.</p>
           </div>
         </article>
 
-        <article class="card">
-          <video controls playsinline preload="metadata" poster="media/motion_performance.jpg">
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="media/motion_performance.jpg" width="540" height="960">
             <source src="media/motion_performance.mp4" type="video/mp4">
           </video>
-          <div class="card-body">
-            <div class="tag">Motion Ad · Performance</div>
-            <h3>Explicativo Animado (Funil Real)</h3>
-            <p>Peça animada via código (Remotion/Three.js) explicando economia de funil e custo por agendamento para clínicas.</p>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">06</span><span>Motion por código · Remotion</span></div>
+            <h3>Explicativo de funil para clínicas</h3>
+            <p>Peça animada construída em código mostrando custo por conversa e retorno em agendamentos.</p>
           </div>
         </article>
       </div>
     </section>
 
-    <section>
-      <h2>Resultados Comprovados em Contas Locais (Meta Ads · CTWA)</h2>
-      <p class="sec-sub">Dados reais do Gerenciador de Anúncios em contas gerenciadas em Blumenau (conversas iniciadas no WhatsApp).</p>
-      <div class="results-grid">
-        <div class="res-card">
-          <div class="res-metric">R$ 8,70 / conv</div>
-          <div class="res-client">Clínica de Quiropraxia · 377 conversas</div>
-          <div class="res-note">Teste de gancho provou 377 vs 7 conversas com o mesmo vídeo — ajuste de abertura + oferta direta.</div>
+    <section id="resultados" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Anúncios campeões em contas locais</h2>
+          <p class="section-note">Conversas iniciadas no WhatsApp via Meta Ads (24/04 a 23/10/2026). Nomes de clientes omitidos por discrição de agência.</p>
         </div>
-        <div class="res-card">
-          <div class="res-metric">R$ 8,44 / conv</div>
-          <div class="res-client">Serviço Residencial Local · 273 conversas</div>
-          <div class="res-note">Criativo antes/depois com âncora de custo de substituição + oferta empilhada e escassez real.</div>
+        <span class="mono-meta">Meta Ads Manager · CTWA</span>
+      </div>
+
+      <div class="perf-layout">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nicho</th>
+                <th class="num">Conversas</th>
+                <th class="num">R$/conversa</th>
+                <th>Volume relativo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <span class="niche-title">Clínica de quiropraxia</span>
+                  <span class="niche-note">Teste de abertura mudou o resultado de 7 para 377 conversas no mesmo vídeo</span>
+                </td>
+                <td class="num">377</td>
+                <td class="num">R$ 8,70</td>
+                <td><div class="bar-track"><div class="bar-fill lead" style="width: 100%"></div></div></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="niche-title">Serviço residencial local</span>
+                  <span class="niche-note">Antes e depois real com âncora de custo de substituição e oferta empilhada</span>
+                </td>
+                <td class="num">273</td>
+                <td class="num">R$ 8,44</td>
+                <td><div class="bar-track"><div class="bar-fill" style="width: 72%"></div></div></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="niche-title">Clínica de podologia</span>
+                  <span class="niche-note">Ângulo de quebra de mito cortou o custo por conversa em cerca de 30%</span>
+                </td>
+                <td class="num">118</td>
+                <td class="num">R$ 9,14</td>
+                <td><div class="bar-track"><div class="bar-fill" style="width: 31%"></div></div></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="niche-title">Residencial sênior</span>
+                  <span class="niche-note">Selo "não é vaga de emprego" filtrou curiosos e derrubou o custo</span>
+                </td>
+                <td class="num">123</td>
+                <td class="num">R$ 6,33</td>
+                <td><div class="bar-track"><div class="bar-fill" style="width: 33%"></div></div></td>
+              </tr>
+              <tr>
+                <td>
+                  <span class="niche-title">Indústria B2B local</span>
+                  <span class="niche-note">Campanha direta da fábrica com pedido de envio da logo no WhatsApp</span>
+                </td>
+                <td class="num">58</td>
+                <td class="num">R$ 6,57</td>
+                <td><div class="bar-track"><div class="bar-fill" style="width: 15%"></div></div></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-        <div class="res-card">
-          <div class="res-metric">R$ 6,33 / conv</div>
-          <div class="res-client">Residencial Sênior · 243+ conversas</div>
-          <div class="res-note">Selo de filtro anti-curioso ("Não é vaga de emprego") cortou leads desqualificados e reduziu o CPA.</div>
+
+        <aside class="perf-aside">
+          <h3>Rastreamento do WhatsApp até a Meta</h3>
+          <p>
+            Em negócio local, o lead decide dentro da conversa. O fluxo lê o atendimento no WhatsApp e devolve eventos de qualificação e venda para a Meta via CAPI.
+          </p>
+          <ul class="aside-list">
+            <li><span>01</span><div>Atendimento inicial automatizado com n8n e Typebot sem travar o comercial</div></li>
+            <li><span>02</span><div>Transcrição de áudios de clientes e registro automático no CRM</div></li>
+            <li><span>03</span><div>Devolução de agendamento e fechamento para treinar o algoritmo da Meta</div></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <div>
+          <h2>Formatos de parceria para agências</h2>
+          <p class="section-note">Atuação por trás da sua marca, sem contato direto com o cliente final e com emissão de nota fiscal via MEI.</p>
         </div>
-        <div class="res-card">
-          <div class="res-metric">R$ 8,17–9,14</div>
-          <div class="res-client">Clínica de Podologia · 425+ conversas</div>
-          <div class="res-note">Troca de ângulo para quebra de mito cortou o custo por conversa em ~30%, mantendo fluxo diário.</div>
+      </div>
+
+      <div class="offer-list">
+        <div class="offer-row">
+          <span class="offer-num">01</span>
+          <h3>Gestão white-label por conta</h3>
+          <p>Assumo contas de Meta Ads e Google Search (clínicas, serviços locais e B2B) por valor fixo mensal, com relatório pronto para você apresentar ao cliente.</p>
         </div>
-        <div class="res-card">
-          <div class="res-metric">R$ 6,57 / conv</div>
-          <div class="res-client">Indústria B2B Local · 132+ conversas</div>
-          <div class="res-note">Campanha B2B de produtos personalizados direto da fábrica com envio rápido de logo no WhatsApp.</div>
+        <div class="offer-row">
+          <span class="offer-num">02</span>
+          <h3>Produção recorrente de criativos em IA</h3>
+          <p>Pacotes mensais de vídeos com apresentador de IA, gêmeo digital do cliente, UGC sintético e variações de gancho para destravar contas sem gravação.</p>
         </div>
-        <div class="res-card">
-          <div class="res-metric">CAPI + WhatsApp</div>
-          <div class="res-client">Rastreamento de ponta a ponta</div>
-          <div class="res-note">Automação que lê atendimentos no WhatsApp e devolve eventos reais de conversão para otimizar o algoritmo da Meta.</div>
+        <div class="offer-row">
+          <span class="offer-num">03</span>
+          <h3>Setup de WhatsApp e eventos CAPI</h3>
+          <p>Implantação pontual do fluxo de atendimento no WhatsApp ligado ao CRM e ao envio de eventos de conversão para a Meta Ads.</p>
         </div>
       </div>
     </section>
 
-    <section>
-      <h2>Como posso somar na sua agência</h2>
-      <p class="sec-sub">Modelo flexível (freela recorrente por conta, pacote de criativos IA ou parceria part-time — MEI ativo com emissão de NF).</p>
-      <div class="services">
-        <div class="srv">
-          <h3>1. Gestão de Tráfego Pago</h3>
-          <p>Meta Ads (CTWA, formulários, vendas) e Google Search para clínicas e negócios locais — com foco em lead qualificado, não só clique barato.</p>
-        </div>
-        <div class="srv">
-          <h3>2. Criativos em IA & Gêmeos Digitais</h3>
-          <p>Produção ágil de variações em vídeo, apresentadores IA e clones digitais para clientes que nunca têm tempo de gravar.</p>
-        </div>
-        <div class="srv">
-          <h3>3. Automação & Tracking (n8n + CAPI)</h3>
-          <p>Atendimento inicial automatizado no WhatsApp, qualificação de leads e devolução de eventos de conversão para a Meta Ads.</p>
-        </div>
-      </div>
-    </section>
-
-    <div class="cta-box">
+    <section class="contact-band">
       <div>
-        <h2>Quer testar em uma conta ou conversar 10 min?</h2>
-        <p>Estou em Blumenau, emito NF como MEI e tenho disponibilidade imediata para parceria recorrente ou demanda pontual de tráfego e criativos IA.</p>
+        <h2>Quer testar em uma conta ou marcar 15 minutos</h2>
+        <p>Estou em Blumenau e tenho cerca de 20 horas livres por semana para apoiar agências com tráfego, criativos em IA ou automação.</p>
       </div>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20parceria." target="_blank">Chamar no WhatsApp</a>
-        <a class="btn btn-ghost" href="media/Guilherme_dos_Santos_CV_PT.pdf" target="_blank">Baixar CV (PT)</a>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20parceria." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-secondary" href="media/Guilherme_dos_Santos_CV_PT.pdf" target="_blank" rel="noopener">Baixar currículo (PT)</a>
       </div>
-    </div>
-  </div>
+    </section>
+  </main>
 </body>
 </html>
