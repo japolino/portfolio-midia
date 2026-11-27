@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="light">
   <title>Guilherme dos Santos, tráfego pago e criativos em IA em Blumenau</title>
   <meta name="description" content="Portfólio de Guilherme dos Santos em Blumenau: gestão de Meta e Google Ads, criativos em vídeo com IA, gêmeos digitais e rastreamento de conversões do WhatsApp para a Meta.">
+  <link rel="icon" type="image/jpeg" href="media/guilherme.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -78,12 +79,21 @@
 
     .wordmark {
       display: inline-flex;
-      align-items: baseline;
+      align-items: center;
       gap: 12px;
       text-decoration: none;
       font-size: 16px;
       font-weight: 500;
       color: var(--ink);
+    }
+
+    .nav-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid var(--line-strong);
+      flex-shrink: 0;
     }
 
     .wordmark-loc {
@@ -504,8 +514,23 @@
       flex-wrap: wrap;
     }
 
+    .contact-person {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .contact-avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--line-strong);
+      flex-shrink: 0;
+    }
+
     .contact-band h2 { margin-bottom: 6px; }
-    .contact-band p { margin: 0; font-size: 15px; color: var(--ink-secondary); max-width: 52ch; }
+    .contact-band p { margin: 0; font-size: 15px; color: var(--ink-secondary); max-width: 50ch; }
     .contact-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 
     @media (max-width: 900px) {
@@ -533,6 +558,7 @@
   <header class="site-header">
     <div class="container nav-bar">
       <a class="wordmark" href="#top">
+        <img class="nav-avatar" src="media/guilherme.jpg" alt="Guilherme dos Santos" width="36" height="36">
         <span>Guilherme dos Santos</span>
         <span class="wordmark-loc">Blumenau, SC</span>
       </a>
@@ -779,9 +805,12 @@
     </section>
 
     <section class="contact-band">
-      <div>
-        <h2>Quer testar em uma conta ou marcar 15 minutos</h2>
-        <p>Estou em Blumenau e tenho cerca de 20 horas livres por semana para apoiar agências com tráfego, criativos em IA ou automação.</p>
+      <div class="contact-person">
+        <img class="contact-avatar" src="media/guilherme.jpg" alt="Guilherme dos Santos" width="72" height="72" loading="lazy">
+        <div>
+          <h2>Quer testar em uma conta ou marcar 15 minutos</h2>
+          <p>Estou em Blumenau e tenho cerca de 20 horas livres por semana para apoiar agências com tráfego, criativos em IA ou automação.</p>
+        </div>
       </div>
       <div class="contact-actions">
         <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Oi%20Guilherme%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20parceria." target="_blank" rel="noopener">Chamar no WhatsApp</a>
