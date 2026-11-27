@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Guilherme dos Santos, AI video ads and Meta performance creative</title>
+  <meta name="description" content="AI video ads, synthetic UGC, client digital clones, code-built 3D motion, and Meta Ads management by Guilherme dos Santos.">
+  <link rel="icon" type="image/jpeg" href="../media/guilherme.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --surface: #ffffff;
+      --surface-muted: #efeae0;
+      --ink: #171614;
+      --ink-secondary: #4e4b45;
+      --ink-muted: #78736a;
+      --line: rgba(23, 22, 20, 0.1);
+      --line-strong: rgba(23, 22, 20, 0.18);
+      --accent: #146c43;
+      --accent-hover: #0f5434;
+      --accent-ink: #ffffff;
+      --font-sans: "Instrument Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+      --ease: cubic-bezier(0.2, 0, 0, 1);
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scrollbar-color: rgba(23, 22, 20, 0.24) transparent; }
+    body { margin: 0; background-color: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+    .container { width: min(1120px, 100%); margin-inline: auto; padding-inline: 24px; }
+
+    .site-header { border-bottom: 1px solid var(--line); background-color: var(--bg); }
+    .nav-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; flex-wrap: wrap; padding-block: 12px; }
+    .wordmark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-size: 16px; font-weight: 500; color: var(--ink); }
+    .nav-avatar { width: 36px; height: 36px; border-radius: 8px; object-fit: cover; border: 1px solid var(--line-strong); flex-shrink: 0; }
+    .wordmark-loc { font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); }
+    .nav-links { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+    .nav-link { font-size: 14px; font-weight: 500; color: var(--ink-secondary); text-decoration: none; transition: color 140ms var(--ease); }
+    .nav-link:hover { color: var(--ink); }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 8px 16px; border-radius: 8px; font-family: var(--font-sans); font-size: 14px; font-weight: 500; text-decoration: none; border: 1px solid transparent; transition: background-color 140ms var(--ease), border-color 140ms var(--ease), transform 120ms var(--ease); }
+    .btn:active { transform: scale(0.985); }
+    .btn-primary { background-color: var(--accent); color: var(--accent-ink); }
+    .btn-primary:hover { background-color: var(--accent-hover); }
+    .btn-secondary { background-color: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+    .btn-secondary:hover { background-color: var(--surface-muted); border-color: rgba(23, 22, 20, 0.28); }
+
+    .hero { padding-block: 48px 56px; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr); gap: 48px; align-items: center; }
+    .kicker { font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); margin: 0 0 16px; }
+    h1 { font-size: clamp(32px, 4.4vw, 48px); font-weight: 500; line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; margin: 0 0 20px; }
+    .hero-copy { font-size: 17px; color: var(--ink-secondary); max-width: 52ch; text-wrap: pretty; margin: 0 0 28px; }
+    .hero-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 36px; }
+
+    .ledger { display: grid; grid-template-columns: repeat(4, minmax(0, max-content)); gap: 24px 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .ledger-item dt { font-size: 13px; color: var(--ink-muted); margin-bottom: 4px; white-space: nowrap; }
+    .ledger-item dd { margin: 0; font-family: var(--font-mono); font-size: 17px; font-weight: 500; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+    .monitor { background-color: #161513; border-radius: 16px; padding: 8px; box-shadow: 0 20px 44px rgba(23, 22, 20, 0.14); max-width: 312px; margin-inline: auto; width: 100%; }
+    .monitor video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 8px; background-color: #0b0b0a; object-fit: cover; }
+    .monitor-bar { display: flex; justify-content: space-between; align-items: center; padding: 10px 6px 4px; font-family: var(--font-mono); font-size: 12px; color: #b7b2a8; font-variant-numeric: tabular-nums; }
+
+    .section { padding-block: 56px; border-top: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: 1px 640px; }
+    .section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 28px; }
+    h2 { font-size: clamp(22px, 2.6vw, 28px); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; text-wrap: balance; margin: 0 0 8px; }
+    .section-note { font-size: 15px; color: var(--ink-secondary); max-width: 58ch; text-wrap: pretty; margin: 0; }
+    .mono-meta { font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+
+    .samples-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .sample { background-color: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 8px; display: flex; flex-direction: column; }
+    .sample video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 6px; background-color: #161513; object-fit: cover; }
+    .sample-body { padding: 14px 8px 8px; display: flex; flex-direction: column; gap: 6px; }
+    .sample-meta { display: flex; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 12px; color: var(--ink-muted); }
+    .sample-idx { color: var(--accent); font-weight: 500; }
+    .sample h3 { font-size: 16px; font-weight: 500; margin: 0; }
+    .sample p { font-size: 14px; color: var(--ink-secondary); margin: 0; text-wrap: pretty; }
+
+    .offer-list { border-top: 1px solid var(--line); }
+    .offer-row { display: grid; grid-template-columns: 44px minmax(0, 240px) minmax(0, 1fr) minmax(0, 140px); gap: 20px; padding-block: 20px; border-bottom: 1px solid var(--line); align-items: baseline; }
+    .offer-num { font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); }
+    .offer-row h3 { font-size: 16px; font-weight: 500; margin: 0; }
+    .offer-row p { font-size: 15px; color: var(--ink-secondary); margin: 0; text-wrap: pretty; }
+    .offer-price { font-family: var(--font-mono); font-size: 15px; font-weight: 500; color: var(--ink); text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+    .contact-band { margin-top: 56px; margin-bottom: 64px; background-color: var(--surface); border: 1px solid var(--line-strong); border-radius: 16px; padding: 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .contact-person { display: flex; align-items: center; gap: 20px; }
+    .contact-avatar { width: 72px; height: 72px; border-radius: 12px; object-fit: cover; border: 1px solid var(--line-strong); flex-shrink: 0; }
+    .contact-band h2 { margin-bottom: 6px; }
+    .contact-band p { margin: 0; font-size: 15px; color: var(--ink-secondary); max-width: 50ch; }
+    .contact-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; padding-block: 32px 40px; gap: 32px; }
+      .ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .samples-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .offer-row { grid-template-columns: 36px minmax(0, 1fr); }
+      .offer-row p, .offer-price { grid-column: 2; text-align: left; }
+    }
+    @media (max-width: 600px) {
+      .container { padding-inline: 16px; }
+      .samples-grid { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a class="wordmark" href="#top">
+        <img class="nav-avatar" src="../media/guilherme.jpg" alt="Guilherme dos Santos" width="36" height="36">
+        <span>Guilherme dos Santos</span>
+        <span class="wordmark-loc">BRT (UTC-3)</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a class="nav-link" href="#work">Samples</a>
+        <a class="nav-link" href="#packages">Packages</a>
+        <a class="nav-link" href="../media/Guilherme_dos_Santos_CV_EN.pdf" target="_blank" rel="noopener">Resume PDF</a>
+        <a class="nav-link" href="../">PT-BR</a>
+        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Hi%20Guilherme%2C%20saw%20your%20AI%20video%20ads%20portfolio." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>Message on WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <section class="hero">
+      <div>
+        <p class="kicker">AI Video Ads · Performance Creative · Meta &amp; Google Ads</p>
+        <h1>AI video ads and performance creative built by a media buyer</h1>
+        <p class="hero-copy">
+          I manage 10 active Meta and Google Ads accounts and produce the video creatives that actually run in them. I build multi-shot AI UGC, founder digital clones with ElevenLabs voice, code-driven 3D and motion ads in Remotion, and WhatsApp-to-Meta CAPI conversion tracking.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">Watch ad samples</a>
+          <a class="btn btn-secondary" href="../media/Guilherme_dos_Santos_CV_EN.pdf" target="_blank" rel="noopener">Download resume (PDF)</a>
+        </div>
+        <dl class="ledger">
+          <div class="ledger-item"><dt>Active ad accounts</dt><dd>10</dd></div>
+          <div class="ledger-item"><dt>Leads generated</dt><dd>2,000+</dd></div>
+          <div class="ledger-item"><dt>Top CTWA CPA</dt><dd>$1.10–$1.60</dd></div>
+          <div class="ledger-item"><dt>Turnaround</dt><dd>48–72 h</dd></div>
+        </dl>
+      </div>
+
+      <div class="monitor">
+        <video controls playsinline preload="metadata" poster="../media/showreel.jpg" width="720" height="1280">
+          <source src="../media/showreel.mp4" type="video/mp4">
+        </video>
+        <div class="monitor-bar">
+          <span>Showreel · 7 ad formats</span>
+          <span>00:38</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Ad creative samples</h2>
+          <p class="section-note">Real client creatives produced in Portuguese and English pipelines (consistent characters, clean lip-sync, tight pacing, 9:16 and 4:5 exports ready for Meta and TikTok Ads Manager).</p>
+        </div>
+        <span class="mono-meta">06 pieces · 9:16</span>
+      </div>
+
+      <div class="samples-grid">
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="../media/debate_ia.jpg" width="540" height="960">
+            <source src="../media/debate_ia.mp4" type="video/mp4">
+          </video>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">01</span><span>AI Studio Debate · Digital Clone</span></div>
+            <h3>1v25 studio debate ad (100% AI)</h3>
+            <p>High-retention Jubilee-style debate format built around a client digital twin with natural speech and dynamic captions.</p>
+          </div>
+        </article>
+
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="../media/case_whatsapp.jpg" width="540" height="960">
+            <source src="../media/case_whatsapp.mp4" type="video/mp4">
+          </video>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">02</span><span>Coded Motion · Case Study</span></div>
+            <h3>Minimalist motion graphics case study</h3>
+            <p>Programmatic monochrome vector motion built in code explaining how WhatsApp response automation unlocked paid ad ROI.</p>
+          </div>
+        </article>
+
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="../media/clone_digital.jpg" width="540" height="960">
+            <source src="../media/clone_digital.mp4" type="video/mp4">
+          </video>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">03</span><span>Digital Twin · Voice Clone</span></div>
+            <h3>Client digital twin with cloned voice</h3>
+            <p>Allows busy founders and clinicians to ship new ad scripts every week without stepping in front of a camera.</p>
+          </div>
+        </article>
+
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="../media/ugc_influencer_ia.jpg" width="540" height="960">
+            <source src="../media/ugc_influencer_ia.mp4" type="video/mp4">
+          </video>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">04</span><span>AI UGC · Food &amp; Delivery</span></div>
+            <h3>Creator-style food delivery ad</h3>
+            <p>Native-looking UGC product and delivery scenes generated with zero studio shoot for rapid offer testing.</p>
+          </div>
+        </article>
+
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="../media/tour_imovel_ia.jpg" width="540" height="960">
+            <source src="../media/tour_imovel_ia.mp4" type="video/mp4">
+          </video>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">05</span><span>AI Video · Real Estate</span></div>
+            <h3>3D walkthrough generated from static photos</h3>
+            <p>Continuous room-to-room camera motion synthesized strictly from still apartment photos.</p>
+          </div>
+        </article>
+
+        <article class="sample">
+          <video controls playsinline preload="metadata" poster="../media/motion_performance.jpg" width="540" height="960">
+            <source src="../media/motion_performance.mp4" type="video/mp4">
+          </video>
+          <div class="sample-body">
+            <div class="sample-meta"><span class="sample-idx">06</span><span>3D Animation · Three.js + Remotion</span></div>
+            <h3>Cel-shaded 3D story ad built in code</h3>
+            <p>Full 77-second animated short rendered in Three.js and Remotion with custom sound design and AI voiceover.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="packages" class="section">
+      <div class="section-head">
+        <div>
+          <h2>Creative testing packages (USD)</h2>
+          <p class="section-note">Structured around the 1-concept × 3-hooks framework so your media buyer gets testable variations instead of a single standalone edit.</p>
+        </div>
+      </div>
+
+      <div class="offer-list">
+        <div class="offer-row">
+          <span class="offer-num">01</span>
+          <h3>Starter test pack</h3>
+          <p>1 master AI video ad (15 to 40 s) + 3 distinct 3-second opening hooks, dynamic captions, ElevenLabs voiceover, 9:16 and 4:5 exports.</p>
+          <div class="offer-price">$180</div>
+        </div>
+        <div class="offer-row">
+          <span class="offer-num">02</span>
+          <h3>Monthly creative testing</h3>
+          <p>3 master concepts × 3 hooks each (9 testable ad variations per month), mixing AI UGC, spokesperson, or coded motion with 48 to 72 h turnaround.</p>
+          <div class="offer-price">$500 / mo</div>
+        </div>
+        <div class="offer-row">
+          <span class="offer-num">03</span>
+          <h3>Custom digital twin or 3D hero ad</h3>
+          <p>Founder/client digital clone with ElevenLabs voice clone, real estate 3D tour from photos, or custom Remotion/Three.js animated ad.</p>
+          <div class="offer-price">From $250</div>
+        </div>
+        <div class="offer-row">
+          <span class="offer-num">04</span>
+          <h3>Meta Ads &amp; WhatsApp CAPI tracking</h3>
+          <p>Part-time Meta/Google Search media buying or one-off n8n + WhatsApp automation sending qualified lead and sale events back to Meta CAPI.</p>
+          <div class="offer-price">$35 / hr</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band">
+      <div class="contact-person">
+        <img class="contact-avatar" src="../media/guilherme.jpg" alt="Guilherme dos Santos" width="72" height="72" loading="lazy">
+        <div>
+          <h2>Need fresh winning hooks without scheduling a shoot</h2>
+          <p>Available in US Eastern / BRT overlap for agencies and DTC brands. English and native Brazilian Portuguese.</p>
+        </div>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-primary" href="https://wa.me/5547992886033?text=Hi%20Guilherme%2C%20I%20saw%20your%20AI%20video%20ads%20portfolio." target="_blank" rel="noopener"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.95L0 24l6.33-1.66a11.87 11.87 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42Zm-8.46 18.3h-.01a9.87 9.87 0 0 1-5.04-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.86 9.86 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.45-4.44 9.87-9.88 9.87Zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>WhatsApp</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/guilherme-dos-santos-60a264298/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
